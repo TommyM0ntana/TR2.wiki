@@ -17,7 +17,7 @@
 ### Setup the home to be the root of our App.
     In config/routes.rb  
 
-![](https://github.com/TommyM0ntana/TR2/blob/master/react-rails-images/step10.png)
+![](https://github.com/TommyM0ntana/TR2/blob/master/step14.png)
 
 
 ###  Install webpack-react, Adding React JS library to your asset pipeline.

@@ -47,7 +47,7 @@
 ### Add the reference to your App component and you can clean it up a little bit as shown.
     In app/javascript/packs/hello_react.jsx:
 
-![](https://github.com/TommyM0ntana/TR2/blob/master/react-rails-images/step12.png)
+![](https://github.com/TommyM0ntana/TR2/blob/master/step12.png)
 
 ## Step-3: Have fun 🚀
 <img src="https://rawgit.com/gorangajic/react-icons/master/react-icons.svg" width="120" alt="React Icons">

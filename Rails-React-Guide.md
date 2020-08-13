@@ -8,6 +8,10 @@
 
 ![](https://github.com/TommyM0ntana/TR2/blob/master/react-rails-images/step0.png)
 
+###  Install webpack-react, Adding React JS library to your asset pipeline.
+
+![](https://github.com/TommyM0ntana/TR2/blob/master/react-rails-images/step1.png)
+
 
 ### Create controller Pages home
 
@@ -18,11 +22,6 @@
     In config/routes.rb  
 
 ![](https://github.com/TommyM0ntana/TR2/blob/master/step14.png)
-
-
-###  Install webpack-react, Adding React JS library to your asset pipeline.
-
-![](https://github.com/TommyM0ntana/TR2/blob/master/react-rails-images/step1.png)
 
 
 ###  Run the rails server.

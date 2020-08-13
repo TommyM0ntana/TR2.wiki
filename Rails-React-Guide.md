@@ -34,7 +34,7 @@
 ### In app/javascript/packs create folder component and inside of it App.js file.
     In App.js add:
 
-![](https://github.com/TommyM0ntana/TR2/blob/master/react-rails-images/step7.png)
+![](https://github.com/TommyM0ntana/TR2/blob/master/step12.png)
 
 
 ### Add the react_component view helper that comes with into the head of your layout file.
@@ -47,7 +47,7 @@
 ### Add the reference to your App component and you can clean it up a little bit as shown.
     In app/javascript/packs/hello_react.jsx:
 
-![](https://github.com/TommyM0ntana/TR2/blob/master/step12.png)
+![](https://github.com/TommyM0ntana/TR2/blob/master/react-rails-images/step11.png)
 
 ## Step-3: Have fun 🚀
 <img src="https://rawgit.com/gorangajic/react-icons/master/react-icons.svg" width="120" alt="React Icons">

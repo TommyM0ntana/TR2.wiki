@@ -4,4 +4,4 @@
 
 ### Step-1: Work Environment
 
-![](desktop/step1)
+![screenshot](desktop/step1.png)

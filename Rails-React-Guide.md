@@ -9,12 +9,12 @@
 ![](https://github.com/TommyM0ntana/TR2/blob/master/react-rails-images/step0.png)
 
 
-### Create controller Pages homepage
+### Create controller Pages home
 
 ![](https://github.com/TommyM0ntana/TR2/blob/master/react-rails-images/step2.png)
 
 
-### Setup the homepage to be the root of our App.
+### Setup the home to be the root of our App.
     In config/routes.rb  
 
 ![](https://github.com/TommyM0ntana/TR2/blob/master/react-rails-images/step10.png)

@@ -4,4 +4,4 @@
 
 ### Step-1: Work Environment
 
-![screenshot](app/assets/images/rails.png)
+![screenshot](app/assets/images/analogy.jpg)

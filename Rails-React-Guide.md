@@ -48,6 +48,9 @@
 
 ![](https://github.com/TommyM0ntana/TR2/blob/master/step11.png)
 
+### Refresh your server 
+    ![](https://github.com/TommyM0ntana/TR2/blob/master/step16.png)
+
 ## Step-3: Have fun 🚀
 <img src="https://rawgit.com/gorangajic/react-icons/master/react-icons.svg" width="120" alt="React Icons">
 
